@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+dist/
+# working notes shared between the local agents, not published
+NOTES.md
